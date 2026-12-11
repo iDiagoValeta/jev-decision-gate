@@ -9,7 +9,7 @@
     "redteam:live": "tsc -p tsconfig.build.json && node dist/redteam.js --live"
   },
   "dependencies": {
-    "@opencode/plugin": "2.1.4"
+    "@opencode/plugin": "2.5.1"
   },
   "devDependencies": {
     "typescript": "^5.6.0"
